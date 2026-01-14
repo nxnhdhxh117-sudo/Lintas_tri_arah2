@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lintas Tri Arah</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #0f0f0f;
+      color: #eaeaea;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+    h1, h2 {
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+    h1 {
+      font-size: 40px;
+      margin-bottom: 5px;
+    }
+    .tagline {
+      text-align: center;
+      font-style: italic;
+      color: #b5b5b5;
+      margin-bottom: 50px;
+    }
+    section {
+      margin-bottom: 60px;
+    }
+    .filosofi p {
+      text-align: center;
+      max-width: 700px;
+      margin: auto;
+    }
+    .members {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #181818;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+    }
+    .card h3 {
+      margin-bottom: 5px;
+    }
+    .role {
+      color: #9a9a9a;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .quote {
+      font-style: italic;
+      font-size: 14px;
+      color: #cfcfcf;
+    }
+    ul {
+      max-width: 600px;
+      margin: auto;
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #888;
+      margin-top: 80px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>LINTAS TRI ARAH</h1>
+      <div class="tagline">Berbeda arah, tetap satu tujuan.</div>
+    </header>
+
+    <section class="filosofi">
+      <h2>Makna & Filosofi</h2>
+      <p>
+        Lintas Tri Arah lahir dari tiga individu dengan jalan hidup, hobi, dan cara pandang yang berbeda.
+        Travelling, motor, seni, futsal, hingga dunia idola—semuanya bergerak ke arah masing-masing.
+        Namun perbedaan arah tidak menjauhkan, justru memperkaya.
+        <br><br>
+        Tri berarti tiga. Arah berarti perjalanan. Lintas berarti pertemuan.
+        Kami tidak dipersatukan oleh kesamaan, tetapi oleh tujuan:
+        tumbuh, saling menguatkan, dan tetap berjalan bersama sampai akhir.
+      </p>
+    </section>
+
+    <section>
+      <h2>Anggota</h2>
+      <div class="members">
+        <div class="card">
+          <h3>Alvin</h3>
+          <div class="role">Travelling & Motor</div>
+          <div class="quote">“Jalan jauh mengajarkan arah pulang.”</div>
+        </div>
+        <div class="card">
+          <h3>Fikih</h3>
+          <div class="role">Travelling & Art</div>
+          <div class="quote">“Seni adalah jejak dari perjalanan.”</div>
+        </div>
+        <div class="card">
+          <h3>Taufik</h3>
+          <div class="role">Futsal & Idol Culture</div>
+          <div class="quote">“Disiplin kecil membentuk tujuan besar.”</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Prinsip Komunitas</h2>
+      <ul>
+        <li>Saling dukung, bukan saling menjatuhkan</li>
+        <li>Ngobrol santai, berpikir jauh</li>
+        <li>Berbeda pendapat tanpa kehilangan arah</li>
+        <li>Persahabatan bukan musiman</li>
+      </ul>
+    </section>
+
+    <footer>
+      © Lintas Tri Arah<br>
+      Tiga arah, satu tujuan.
+    </footer>
+  </div>
+
+</body>
+</html>
